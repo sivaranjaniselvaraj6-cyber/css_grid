@@ -1,0 +1,116 @@
+h1 {
+  background-color: rgb(204, 208, 255);
+  text-align: center;
+  color: rgb(0, 0, 0);
+  padding: 50px;
+  margin-bottom: 0%;
+}
+a {
+  text-decoration: none;
+}
+nav {
+  position: sticky;
+  top: 0;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  background-color: rgb(172, 178, 255);
+  margin-top: 0%;
+  font-size: larger;
+  padding: 20px;
+  color: rgb(0, 0, 0);
+}
+a:hover {
+  color: white;
+}
+.six {
+  display: flex;
+  justify-content: center;
+}
+.ten {
+  background-color: white;
+  padding: 15px;
+}
+.ten:hover {
+  background-color: rgb(230, 212, 250);
+}
+.nine {
+  background-color: white;
+  padding: 15px;
+  gap: 50px;
+  justify-content: center;
+}
+.nine:hover {
+  background-color: rgb(230, 212, 250);
+}
+.eight {
+  background-color: white;
+  padding: 15px;
+}
+.eight:hover {
+  background-color: rgb(230, 212, 250);
+}
+.one {
+  display: flex;
+  justify-content: center;
+}
+.seven {
+  background-color: white;
+  padding: 15px;
+}
+.seven:hover {
+  background-color: rgb(230, 212, 250);
+}
+.five {
+  background-color: white;
+  padding: 15px;
+  gap: 50px;
+  justify-content: center;
+}
+.five:hover {
+  background-color: rgb(230, 212, 250);
+}
+.four {
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+}
+.four:hover {
+  background-color: rgb(230, 212, 250);
+}
+.web {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 350px;
+  font-size: medium;
+  font-weight: 200;
+  background-color: rgb(80, 94, 106);
+  margin-left: 250px;
+  margin-right: 250px;
+  padding-top: 20px;
+  margin-bottom: 0%;
+  color: white;
+  padding-right: 50px;
+  padding-bottom: 20px;
+  margin-left: 15%;
+}
+.program {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 100px;
+  font-size: medium;
+  font-weight: 200;
+  background-color: rgb(80, 94, 106);
+  margin-left: 250px;
+  margin-right: 250px;
+  padding-top: 20px;
+  margin-bottom: 0%;
+  color: white;
+  padding-right: 25px;
+  padding-bottom: 25px;
+}
